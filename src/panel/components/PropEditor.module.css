@@ -1,0 +1,59 @@
+.row {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  padding: 2px var(--spacing-md);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+  line-height: 1.6;
+  min-width: 0;
+}
+
+.name {
+  color: var(--color-prop);
+  flex-shrink: 0;
+}
+
+.separator {
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+}
+
+.value {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+  min-width: 0;
+}
+
+.editable {
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  padding: 0 2px;
+  margin: 0 -2px;
+}
+
+.editable:hover {
+  outline: 1px solid var(--color-border);
+}
+
+.editInput {
+  flex: 1;
+  height: 18px;
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+  background: var(--color-bg-tertiary);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+  color: var(--color-text);
+  padding: 0 4px;
+  outline: none;
+  min-width: 0;
+}
+
+.string { color: var(--color-value-string); }
+.number { color: var(--color-value-number); }
+.boolean { color: var(--color-value-boolean); }
+.null { color: var(--color-value-null); }
+.other { color: var(--color-text-muted); font-style: italic; }

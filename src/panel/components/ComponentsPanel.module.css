@@ -1,0 +1,69 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg-secondary);
+  height: var(--toolbar-height);
+  flex-shrink: 0;
+}
+
+.refreshBtn {
+  font-size: 14px;
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  color: var(--color-text-muted);
+  transition: color 0.1s;
+}
+
+.refreshBtn:hover {
+  color: var(--color-text);
+  background: var(--color-bg-hover);
+}
+
+.nodeCount {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.content {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.treePane {
+  flex: 1;
+  overflow: auto;
+  min-width: 200px;
+}
+
+.resizeHandle {
+  width: 5px;
+  flex-shrink: 0;
+  cursor: col-resize;
+  background: var(--color-border);
+  transition: background 0.15s;
+  position: relative;
+}
+
+.resizeHandle:hover,
+.resizeHandle:active {
+  background: var(--color-accent);
+}
+
+.detailPane {
+  flex-shrink: 0;
+  overflow: auto;
+  background: var(--color-bg-secondary);
+}

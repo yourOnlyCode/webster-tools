@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Stencil DevTools",
+  "version": "0.1.0",
+  "description": "Inspect and profile StencilJS web components — like React DevTools but for Stencil.",
+  "icons": {
+    "16": "assets/icons/icon-16.png",
+    "48": "assets/icons/icon-48.png",
+    "128": "assets/icons/icon-128.png"
+  },
+  "devtools_page": "devtools-page.html",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content-script.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "permissions": ["storage", "alarms", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "web_accessible_resources": [
+    {
+      "resources": ["injected-hook.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

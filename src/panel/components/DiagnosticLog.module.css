@@ -1,0 +1,136 @@
+.container {
+  border-top: 1px solid var(--color-border);
+  background: var(--color-bg-secondary);
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 var(--spacing-md);
+  gap: var(--spacing-sm);
+  cursor: pointer;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.header:hover {
+  background: var(--color-bg-hover);
+}
+
+.arrow {
+  font-size: 9px;
+  color: var(--color-text-muted);
+  width: 10px;
+  text-align: center;
+}
+
+.title {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.count {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  background: var(--color-bg-tertiary);
+  border-radius: 8px;
+  padding: 0 6px;
+  min-width: 18px;
+  text-align: center;
+  line-height: 16px;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.clearBtn {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  padding: 0 4px;
+  border-radius: var(--radius-sm);
+}
+
+.clearBtn:hover {
+  color: var(--color-text);
+  background: var(--color-bg-tertiary);
+}
+
+.logList {
+  height: 150px;
+  overflow-y: auto;
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+  line-height: 1.6;
+  padding: var(--spacing-xs) 0;
+}
+
+.entry {
+  display: flex;
+  align-items: baseline;
+  padding: 1px var(--spacing-md);
+  gap: var(--spacing-sm);
+  white-space: nowrap;
+}
+
+.entry:hover {
+  background: var(--color-bg-hover);
+}
+
+.timestamp {
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+}
+
+.tag {
+  font-size: 9px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  padding: 0 4px;
+  border-radius: 3px;
+  flex-shrink: 0;
+  line-height: 15px;
+}
+
+.tagHook {
+  background: rgba(78, 201, 176, 0.15);
+  color: var(--color-tag);
+}
+
+.tagStore {
+  background: rgba(86, 156, 214, 0.15);
+  color: var(--color-accent);
+}
+
+.tagContent {
+  background: rgba(197, 134, 192, 0.15);
+  color: var(--color-accent-purple);
+}
+
+.message {
+  color: var(--color-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.levelWarn .message {
+  color: var(--color-accent-yellow);
+}
+
+.levelError .message {
+  color: var(--color-accent-red);
+}
+
+.empty {
+  color: var(--color-text-muted);
+  padding: var(--spacing-md);
+  text-align: center;
+  font-family: var(--font-ui);
+  font-size: var(--font-size-sm);
+}

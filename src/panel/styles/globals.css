@@ -1,0 +1,125 @@
+:root {
+  --color-bg: #1e1e1e;
+  --color-bg-secondary: #252526;
+  --color-bg-tertiary: #2d2d2d;
+  --color-bg-hover: #2a2d2e;
+  --color-bg-selected: #094771;
+  --color-border: #3e3e42;
+  --color-text: #cccccc;
+  --color-text-muted: #858585;
+  --color-text-bright: #ffffff;
+  --color-accent: #569cd6;
+  --color-accent-green: #6a9955;
+  --color-accent-yellow: #dcdcaa;
+  --color-accent-orange: #ce9178;
+  --color-accent-purple: #c586c0;
+  --color-accent-red: #f44747;
+  --color-tag: #4ec9b0;
+  --color-prop: #9cdcfe;
+  --color-value-string: #ce9178;
+  --color-value-number: #b5cea8;
+  --color-value-boolean: #569cd6;
+  --color-value-null: #569cd6;
+  --color-highlight-fast: rgba(104, 182, 255, 0.35);
+  --color-highlight-medium: rgba(255, 200, 50, 0.35);
+  --color-highlight-slow: rgba(244, 71, 71, 0.35);
+  --font-mono: 'Menlo', 'Monaco', 'Consolas', 'Courier New', monospace;
+  --font-ui: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-size-xs: 10px;
+  --font-size-sm: 11px;
+  --font-size-base: 12px;
+  --font-size-md: 13px;
+  --radius-sm: 3px;
+  --radius-md: 5px;
+  --spacing-xs: 2px;
+  --spacing-sm: 4px;
+  --spacing-md: 8px;
+  --spacing-lg: 12px;
+  --spacing-xl: 16px;
+  --toolbar-height: 30px;
+  --tab-height: 28px;
+  --sidebar-width: 300px;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --color-bg: #f3f3f3;
+    --color-bg-secondary: #ffffff;
+    --color-bg-tertiary: #ebebeb;
+    --color-bg-hover: #e8e8e8;
+    --color-bg-selected: #0060c0;
+    --color-border: #d4d4d4;
+    --color-text: #1e1e1e;
+    --color-text-muted: #707070;
+    --color-text-bright: #000000;
+    --color-accent: #0451a5;
+    --color-accent-green: #008000;
+    --color-accent-yellow: #795e26;
+    --color-accent-orange: #a31515;
+    --color-accent-purple: #af00db;
+    --color-accent-red: #cd3131;
+    --color-tag: #267f99;
+    --color-prop: #0451a5;
+    --color-value-string: #a31515;
+    --color-value-number: #098658;
+    --color-value-boolean: #0000ff;
+    --color-value-null: #0000ff;
+  }
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: var(--font-size-base);
+  line-height: 1.4;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-ui);
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+}
+
+input {
+  font-family: var(--font-ui);
+  font-size: var(--font-size-base);
+  background: var(--color-bg-tertiary);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 2px 6px;
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--color-accent);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
